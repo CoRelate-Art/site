@@ -1,0 +1,16 @@
+Fonts bundled with this site:
+
+Inter
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Licensed under the SIL Open Font License, Version 1.1. See OFL.txt.
+Files: inter-latin.woff2, inter-latin-ext.woff2 (variable, from Fontsource).
+
+Fraunces
+Copyright 2020 The Fraunces Project Authors (https://github.com/googlefonts/fraunces)
+Licensed under the SIL Open Font License, Version 1.1. See OFL.txt.
+Files: fraunces-latin.woff2, fraunces-latin-ext.woff2,
+fraunces-latin-italic.woff2, fraunces-latin-ext-italic.woff2
+(variable, from Fontsource).
+
+These files are redistributed so the site does not depend on a third-party
+font host at runtime.
